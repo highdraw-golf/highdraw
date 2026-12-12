@@ -90,12 +90,12 @@ const PRODUCT_SOCIAL_SPECS: CatalogSocialSpec[] = [
   {
     id: 'outerwear-f218-fleece',
     slug: 'clubhouse-value-fleece-quarter-zip',
-    name: 'The Clubhouse Value Fleece 1/4-Zip Pullover',
+    name: 'The Clubhouse Stretch 1/4-Zip Pullover',
     price: 68,
     description:
-      'Year-round 8.3 oz low-pill midweight fleece with twill-taped neck, reverse coil zipper, and direct High Draw chest embroidery.',
-    fabric: '100% Low-Pill Midweight Polyester Fleece',
-    washGuarantee: 'Low-Pill Fleece Guarantee • 100+ Washes',
+      'Smooth 6.8 oz 90/10 polyester-spandex stretch performance quarter-zip with moisture-wicking soft-brushed interior, chin guard, and direct High Draw chest embroidery.',
+    fabric: '90% Polyester / 10% Spandex Performance Stretch Knit',
+    washGuarantee: 'Smooth Stretch Performance Guarantee • 100+ Washes',
   },
   {
     id: 'tournament-tour-spec-polo',

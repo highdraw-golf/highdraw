@@ -88,7 +88,7 @@ function getGatewayExports() {
   };
 }
 
-test('1. SERVER_PRINTIFY_LEDGER has 1-to-1 parity across all 16 products and 728 variants in printify_ledger.json', () => {
+test('1. SERVER_PRINTIFY_LEDGER has 1-to-1 parity across all 16 products and 710 variants in printify_ledger.json', () => {
   const { SERVER_PRINTIFY_LEDGER } = getGatewayExports();
   const ledgerKeys = Object.keys(SERVER_PRINTIFY_LEDGER);
   assert.equal(ledgerKeys.length, LEDGER_DATA.products.length);
@@ -104,7 +104,7 @@ test('1. SERVER_PRINTIFY_LEDGER has 1-to-1 parity across all 16 products and 728
       totalVariants++;
     }
   }
-  assert.equal(totalVariants, 728);
+  assert.equal(totalVariants, 710);
 });
 
 test('2. Checkout action accepts all SKUs, ignores tampered client prices, sets {CHECKOUT_SESSION_ID}, and embeds metadata', async () => {
@@ -270,7 +270,7 @@ test('3. resolveServerFulfillmentItems fixes XXL (BP 3322), L/XL (BP 5272), Club
     [{ product_id: '6af3a9c684c3e9e3630db348', variant_id: 124483, quantity: 1 }]
   );
 
-  // BP 3630 Clubhouse Fleece 1/4-Zip Mark + Wordmark
+  // BP 2023 Clubhouse Stretch 1/4-Zip (ST850) Mark + Wordmark (legacy Iron Grey aliases to Charcoal Grey XL = 123808)
   assert.deepEqual(
     resolveServerFulfillmentItems({
       id: 'outerwear-f218-fleece',
@@ -279,7 +279,19 @@ test('3. resolveServerFulfillmentItems fixes XXL (BP 3322), L/XL (BP 5272), Club
       logoStyle: 'mark_text',
       quantity: 1,
     }),
-    [{ product_id: '6af356e339e9d7101d062c32', variant_id: 202389, quantity: 1 }]
+    [{ product_id: '6b1d6651bbc56b8f890434e7', variant_id: 123808, quantity: 1 }]
+  );
+
+  // BP 2023 Clubhouse Stretch 1/4-Zip (ST850) Mark-Only True Navy L = 123756
+  assert.deepEqual(
+    resolveServerFulfillmentItems({
+      id: 'outerwear-f218-fleece',
+      color: 'True Navy',
+      size: 'L',
+      logoStyle: 'mark_only',
+      quantity: 1,
+    }),
+    [{ product_id: '6b1d6650cd02fff7780f77a9', variant_id: 123756, quantity: 1 }]
   );
 
   // Foursome Scramble Kit: Mixed Foursome Selection + 2 Men's + 2 Women's

@@ -176,7 +176,11 @@ export function resolvePrintifyFulfillment(input: {
   }
 
   const spec = SILHOUETTE_SPECS[silhouetteId] || SILHOUETTE_SPECS['men-polo-st740'];
-  const cleanColorName = (input.color || '').split('•')[0].trim();
+  const rawColorName = (input.color || '').split('•')[0].trim();
+  const cleanColorName =
+    silhouetteId === 'outerwear-f218-fleece' && rawColorName.toLowerCase() === 'iron grey'
+      ? 'Charcoal Grey'
+      : rawColorName;
 
   const colorEntry =
     spec.colorMap[cleanColorName] ||

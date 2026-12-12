@@ -240,7 +240,7 @@ function estimateGarmentCostDollars(description: string, qty: number): { cogs: n
     return { cogs: 82.0 * qty, garmentUnits: 4 * qty };
   }
   if (lower.includes('fleece') || lower.includes('1/4-zip') || lower.includes('quarter-zip') || lower.includes('pullover')) {
-    return { cogs: 27.5 * qty, garmentUnits: qty };
+    return { cogs: 30.63 * qty, garmentUnits: qty };
   }
   if (lower.includes('clubhouse')) {
     return { cogs: 24.75 * qty, garmentUnits: qty };

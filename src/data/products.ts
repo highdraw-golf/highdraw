@@ -119,7 +119,8 @@ export function getColorwayAngles(
     'Grey Concrete': 'grey-concrete',
     'True Royal': 'true-royal',
     'True Navy': 'true-navy',
-    'Iron Grey': 'iron-grey',
+    'Charcoal Grey': 'charcoal-grey',
+    'Iron Grey': 'charcoal-grey',
     'Charcoal Grey Heather': 'grey-heather',
     'Magnet Slate': 'magnet',
     'Aegean Blue Heather': 'aegean-blue-heather',
@@ -184,12 +185,12 @@ export function getColorwayAngles(
     ];
   }
 
-  // Clubhouse Value Fleece 1/4-Zip (F218)
+  // Clubhouse Stretch 1/4-Zip (ST850)
   if (product.id === 'outerwear-f218-fleece') {
     return [
       {
         id: 'factory_mockup',
-        label: `Embroidered Fleece (${logoMockupSlug.replace('mark-', '').toUpperCase()})`,
+        label: `Stitched Studio View (${logoMockupSlug.replace('mark-', '').toUpperCase()})`,
         src: `/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-${logoMockupSlug}--${mockupColorSlug}.jpg`,
         supportsOverlay: false,
       },
@@ -201,7 +202,7 @@ export function getColorwayAngles(
       },
       {
         id: 'collar_detail',
-        label: 'Cadet Collar & Coil Zip',
+        label: 'Cadet Collar & Chin Guard',
         src: '/assets/products/bespoke/quarter_zip_hero_wood.jpg',
         supportsOverlay: false,
       },
@@ -936,7 +937,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'outerwear-f218-fleece',
     slug: 'clubhouse-value-fleece-quarter-zip',
-    name: 'The Clubhouse Value Fleece 1/4-Zip Pullover',
+    name: 'The Clubhouse Stretch 1/4-Zip Pullover',
     tier: 'clubhouse',
     badge: 'THE CLUBHOUSE',
     category: 'outerwear',
@@ -948,7 +949,7 @@ export const PRODUCTS: Product[] = [
     secondaryImage: '/assets/products/editorial/quarter_zip_pullover_action.jpg',
     gallery: [
       '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-monogram--true-navy.jpg',
-      '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-only--iron-grey.jpg',
+      '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-only--charcoal-grey.jpg',
       '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark--black.jpg',
     ],
     colors: [
@@ -959,9 +960,9 @@ export const PRODUCTS: Product[] = [
         defaultLogoColor: 'white',
       },
       {
-        name: 'Iron Grey',
+        name: 'Charcoal Grey',
         hex: '#4B5563',
-        image: '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-monogram--iron-grey.jpg',
+        image: '/assets/products/printify_mockups/high-draw-clubhouse-fleece-quarter-zip-mark-monogram--charcoal-grey.jpg',
         defaultLogoColor: 'white',
       },
       {
@@ -971,21 +972,21 @@ export const PRODUCTS: Product[] = [
         defaultLogoColor: 'white',
       },
     ],
-    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL', '6XL'],
-    description: 'Year-round warmth and coziness for twilight putting contests and clubhouse patio fire pits. Crafted from 8.3-ounce low-pill midweight thermal fleece with a twill-taped neck, reverse coil zipper, and open cuffs.',
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'],
+    description: 'Smooth, athletic warmth engineered for early-morning tee times and evening clubhouse layers. Crafted from a 6.8-ounce 90/10 polyester-spandex stretch knit with a soft-brushed moisture-wicking interior, cadet collar with chin guard, and zero bulk through the swing.',
     features: [
-      '8.3-ounce, 100% low-pill polyester midweight fleece',
-      'Twill-taped neck and reverse coil zipper with chin guard',
-      'Open cuffs and hem for easy layering over polos',
-      'Direct 2.25" High Draw embroidery on left chest in crisp white thread',
+      '6.8-ounce, 90/10 poly/spandex smooth performance stretch knit',
+      'Soft-brushed moisture-wicking interior with zero bulk through impact',
+      'Cadet collar with chin guard, raglan sleeves, and open cuffs/hem',
+      'Direct High Draw left-chest embroidery calibrated at 2.75" × 2.625" in crisp white thread',
     ],
-    washGuarantee: 'Low-Pill Fleece Guarantee • 100+ Washes',
+    washGuarantee: 'Smooth Stretch Performance Guarantee • 100+ Washes',
     specs: {
-      fabric: '100% Low-Pill Midweight Polyester Fleece',
-      weight: '8.3 oz Heavy Cozy Thermal Hand',
-      collar: 'Cadet Collar with Reverse Coil Zipper',
-      fit: 'Comfort Layering Fit over polos and sweaters',
-      protection: 'Thermal Wind & Chill Resistance',
+      fabric: '90% Polyester / 10% Spandex Performance Stretch Knit',
+      weight: '6.8 oz Smooth Brushed-Back Stretch',
+      collar: 'Cadet Collar with Chin Guard & Reverse Coil Zip',
+      fit: 'Athletic Layering Fit with Raglan Sleeves for Full Swing Mobility',
+      protection: 'Moisture-Wicking Thermal Layering',
     },
   },
   {

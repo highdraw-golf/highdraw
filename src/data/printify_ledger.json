@@ -9688,1659 +9688,6 @@
       ]
     },
     {
-      "id": "6af356e339e9d7101d062c32",
-      "title": "High Draw Clubhouse Fleece Quarter-Zip - Mark + Wordmark",
-      "blueprint_id": 3630,
-      "print_provider_id": 217,
-      "variants_count": 30,
-      "variants": [
-        {
-          "id": 202339,
-          "title": "XS / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9311
-          ]
-        },
-        {
-          "id": 202342,
-          "title": "2XL / Black",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9311
-          ]
-        },
-        {
-          "id": 202344,
-          "title": "XS / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9330
-          ]
-        },
-        {
-          "id": 202345,
-          "title": "2XL / Iron Grey",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9330
-          ]
-        },
-        {
-          "id": 202350,
-          "title": "XS / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9317
-          ]
-        },
-        {
-          "id": 202352,
-          "title": "2XL / True Navy",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9317
-          ]
-        },
-        {
-          "id": 202354,
-          "title": "S / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9311
-          ]
-        },
-        {
-          "id": 202355,
-          "title": "3XL / Black",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9311
-          ]
-        },
-        {
-          "id": 202357,
-          "title": "S / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9330
-          ]
-        },
-        {
-          "id": 202359,
-          "title": "3XL / Iron Grey",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9330
-          ]
-        },
-        {
-          "id": 202361,
-          "title": "S / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9317
-          ]
-        },
-        {
-          "id": 202363,
-          "title": "3XL / True Navy",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9317
-          ]
-        },
-        {
-          "id": 202366,
-          "title": "M / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9311
-          ]
-        },
-        {
-          "id": 202370,
-          "title": "4XL / Black",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9311
-          ]
-        },
-        {
-          "id": 202371,
-          "title": "M / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9330
-          ]
-        },
-        {
-          "id": 202372,
-          "title": "4XL / Iron Grey",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9330
-          ]
-        },
-        {
-          "id": 202373,
-          "title": "M / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9317
-          ]
-        },
-        {
-          "id": 202375,
-          "title": "4XL / True Navy",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9317
-          ]
-        },
-        {
-          "id": 202379,
-          "title": "L / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9311
-          ]
-        },
-        {
-          "id": 202380,
-          "title": "5XL / Black",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9311
-          ]
-        },
-        {
-          "id": 202381,
-          "title": "L / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9330
-          ]
-        },
-        {
-          "id": 202382,
-          "title": "5XL / Iron Grey",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9330
-          ]
-        },
-        {
-          "id": 202383,
-          "title": "L / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9317
-          ]
-        },
-        {
-          "id": 202384,
-          "title": "5XL / True Navy",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9317
-          ]
-        },
-        {
-          "id": 202387,
-          "title": "XL / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9311
-          ]
-        },
-        {
-          "id": 202388,
-          "title": "6XL / Black",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9311
-          ]
-        },
-        {
-          "id": 202389,
-          "title": "XL / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9330
-          ]
-        },
-        {
-          "id": 202390,
-          "title": "6XL / Iron Grey",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9330
-          ]
-        },
-        {
-          "id": 202391,
-          "title": "XL / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9317
-          ]
-        },
-        {
-          "id": 202392,
-          "title": "6XL / True Navy",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9317
-          ]
-        }
-      ],
-      "images": [
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202381/163998/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202381/164000/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202381/164002/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202381/164004/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202381/164006/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202379/163998/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202379/164000/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202379/164002/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202379/164004/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202379/164006/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202383/163998/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202383/164000/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202383/164002/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202383/164004/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af356e339e9d7101d062c32/202383/164006/high-draw-clubhouse-fleece-quarter-zip-mark-wordmark.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6af35680acad20a7f90be47d",
-      "title": "High Draw Clubhouse Fleece Quarter-Zip - Mark Only",
-      "blueprint_id": 3630,
-      "print_provider_id": 217,
-      "variants_count": 30,
-      "variants": [
-        {
-          "id": 202339,
-          "title": "XS / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9311
-          ]
-        },
-        {
-          "id": 202342,
-          "title": "2XL / Black",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9311
-          ]
-        },
-        {
-          "id": 202344,
-          "title": "XS / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9330
-          ]
-        },
-        {
-          "id": 202345,
-          "title": "2XL / Iron Grey",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9330
-          ]
-        },
-        {
-          "id": 202350,
-          "title": "XS / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9317
-          ]
-        },
-        {
-          "id": 202352,
-          "title": "2XL / True Navy",
-          "price": 5302,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9317
-          ]
-        },
-        {
-          "id": 202354,
-          "title": "S / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9311
-          ]
-        },
-        {
-          "id": 202355,
-          "title": "3XL / Black",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9311
-          ]
-        },
-        {
-          "id": 202357,
-          "title": "S / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9330
-          ]
-        },
-        {
-          "id": 202359,
-          "title": "3XL / Iron Grey",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9330
-          ]
-        },
-        {
-          "id": 202361,
-          "title": "S / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9317
-          ]
-        },
-        {
-          "id": 202363,
-          "title": "3XL / True Navy",
-          "price": 5532,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9317
-          ]
-        },
-        {
-          "id": 202366,
-          "title": "M / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9311
-          ]
-        },
-        {
-          "id": 202370,
-          "title": "4XL / Black",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9311
-          ]
-        },
-        {
-          "id": 202371,
-          "title": "M / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9330
-          ]
-        },
-        {
-          "id": 202372,
-          "title": "4XL / Iron Grey",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9330
-          ]
-        },
-        {
-          "id": 202373,
-          "title": "M / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9317
-          ]
-        },
-        {
-          "id": 202375,
-          "title": "4XL / True Navy",
-          "price": 5733,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9317
-          ]
-        },
-        {
-          "id": 202379,
-          "title": "L / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9311
-          ]
-        },
-        {
-          "id": 202380,
-          "title": "5XL / Black",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9311
-          ]
-        },
-        {
-          "id": 202381,
-          "title": "L / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9330
-          ]
-        },
-        {
-          "id": 202382,
-          "title": "5XL / Iron Grey",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9330
-          ]
-        },
-        {
-          "id": 202383,
-          "title": "L / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9317
-          ]
-        },
-        {
-          "id": 202384,
-          "title": "5XL / True Navy",
-          "price": 5933,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9317
-          ]
-        },
-        {
-          "id": 202387,
-          "title": "XL / Black",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9311
-          ]
-        },
-        {
-          "id": 202388,
-          "title": "6XL / Black",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9311
-          ]
-        },
-        {
-          "id": 202389,
-          "title": "XL / Iron Grey",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9330
-          ]
-        },
-        {
-          "id": 202390,
-          "title": "6XL / Iron Grey",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9330
-          ]
-        },
-        {
-          "id": 202391,
-          "title": "XL / True Navy",
-          "price": 4830,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9317
-          ]
-        },
-        {
-          "id": 202392,
-          "title": "6XL / True Navy",
-          "price": 6135,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9317
-          ]
-        }
-      ],
-      "images": [
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202381/163998/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202381/164000/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202381/164002/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202381/164004/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202381/164006/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202379/163998/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202379/164000/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202379/164002/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202379/164004/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202379/164006/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202383/163998/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202383/164000/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202383/164002/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202383/164004/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af35680acad20a7f90be47d/202383/164006/high-draw-clubhouse-fleece-quarter-zip-mark-only.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6af3547ffa34d65eed0a284b",
-      "title": "High Draw Clubhouse Fleece Quarter-Zip - Mark + Monogram",
-      "blueprint_id": 3630,
-      "print_provider_id": 217,
-      "variants_count": 30,
-      "variants": [
-        {
-          "id": 202339,
-          "title": "XS / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9311
-          ]
-        },
-        {
-          "id": 202342,
-          "title": "2XL / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9311
-          ]
-        },
-        {
-          "id": 202344,
-          "title": "XS / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9330
-          ]
-        },
-        {
-          "id": 202345,
-          "title": "2XL / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9330
-          ]
-        },
-        {
-          "id": 202350,
-          "title": "XS / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11338,
-            9317
-          ]
-        },
-        {
-          "id": 202352,
-          "title": "2XL / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11342,
-            9317
-          ]
-        },
-        {
-          "id": 202354,
-          "title": "S / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9311
-          ]
-        },
-        {
-          "id": 202355,
-          "title": "3XL / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9311
-          ]
-        },
-        {
-          "id": 202357,
-          "title": "S / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9330
-          ]
-        },
-        {
-          "id": 202359,
-          "title": "3XL / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9330
-          ]
-        },
-        {
-          "id": 202361,
-          "title": "S / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11339,
-            9317
-          ]
-        },
-        {
-          "id": 202363,
-          "title": "3XL / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11343,
-            9317
-          ]
-        },
-        {
-          "id": 202366,
-          "title": "M / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9311
-          ]
-        },
-        {
-          "id": 202370,
-          "title": "4XL / Black",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9311
-          ]
-        },
-        {
-          "id": 202371,
-          "title": "M / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9330
-          ]
-        },
-        {
-          "id": 202372,
-          "title": "4XL / Iron Grey",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9330
-          ]
-        },
-        {
-          "id": 202373,
-          "title": "M / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11340,
-            9317
-          ]
-        },
-        {
-          "id": 202375,
-          "title": "4XL / True Navy",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11344,
-            9317
-          ]
-        },
-        {
-          "id": 202379,
-          "title": "L / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9311
-          ]
-        },
-        {
-          "id": 202380,
-          "title": "5XL / Black",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9311
-          ]
-        },
-        {
-          "id": 202381,
-          "title": "L / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9330
-          ]
-        },
-        {
-          "id": 202382,
-          "title": "5XL / Iron Grey",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9330
-          ]
-        },
-        {
-          "id": 202383,
-          "title": "L / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11341,
-            9317
-          ]
-        },
-        {
-          "id": 202384,
-          "title": "5XL / True Navy",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11345,
-            9317
-          ]
-        },
-        {
-          "id": 202387,
-          "title": "XL / Black",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9311
-          ]
-        },
-        {
-          "id": 202388,
-          "title": "6XL / Black",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9311
-          ]
-        },
-        {
-          "id": 202389,
-          "title": "XL / Iron Grey",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9330
-          ]
-        },
-        {
-          "id": 202390,
-          "title": "6XL / Iron Grey",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9330
-          ]
-        },
-        {
-          "id": 202391,
-          "title": "XL / True Navy",
-          "price": 5500,
-          "is_enabled": true,
-          "options": [
-            11347,
-            9317
-          ]
-        },
-        {
-          "id": 202392,
-          "title": "6XL / True Navy",
-          "price": 6000,
-          "is_enabled": true,
-          "options": [
-            11346,
-            9317
-          ]
-        }
-      ],
-      "images": [
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202381/163998/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202381/164000/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202381/164002/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202381/164004/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202381/164006/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202344,
-            202345,
-            202357,
-            202359,
-            202371,
-            202372,
-            202381,
-            202382,
-            202389,
-            202390
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202379/163998/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202379/164000/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202379/164002/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202379/164004/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202379/164006/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202339,
-            202342,
-            202354,
-            202355,
-            202366,
-            202370,
-            202379,
-            202380,
-            202387,
-            202388
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202383/163998/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-chest",
-          "is_default": true,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202383/164000/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-chest",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202383/164002/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=back",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202383/164004/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=left-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        },
-        {
-          "src": "https://images-api.printify.com/mockup/6af3547ffa34d65eed0a284b/202383/164006/high-draw-clubhouse-fleece-quarter-zip-mark-monogram.jpg?camera_label=right-sleeve",
-          "is_default": false,
-          "variant_ids": [
-            202350,
-            202352,
-            202361,
-            202363,
-            202373,
-            202375,
-            202383,
-            202384,
-            202391,
-            202392
-          ]
-        }
-      ]
-    },
-    {
       "id": "6abac00a7ed05bbe6f073036",
       "title": "Flexfit Cool & Dry Poly Block Mesh Cap",
       "blueprint_id": 5272,
@@ -11658,6 +10005,604 @@
           ]
         }
       ]
+    },
+    {
+      "id": "6b1d664e20fa92cc291003e8",
+      "title": "High Draw Clubhouse Stretch Quarter-Zip — Mark + Monogram",
+      "blueprint_id": 2023,
+      "print_provider_id": 217,
+      "variants": [
+        {
+          "id": 123722,
+          "title": "2XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123726,
+          "title": "2XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123732,
+          "title": "3XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123736,
+          "title": "3XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123742,
+          "title": "4XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123746,
+          "title": "4XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123752,
+          "title": "L / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123756,
+          "title": "L / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123762,
+          "title": "M / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123766,
+          "title": "M / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123772,
+          "title": "S / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123776,
+          "title": "S / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123782,
+          "title": "XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123786,
+          "title": "XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123792,
+          "title": "XS / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123796,
+          "title": "XS / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123802,
+          "title": "2XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123803,
+          "title": "3XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123804,
+          "title": "4XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123805,
+          "title": "L / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123806,
+          "title": "M / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123807,
+          "title": "S / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123808,
+          "title": "XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123809,
+          "title": "XS / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d664e20fa92cc291003e8/123752/126014/high-draw-clubhouse-stretch-quarter-zip-mark-monogram.jpg?camera_label=front",
+          "variant_ids": [
+            123752,
+            123722,
+            123732,
+            123742,
+            123762,
+            123772,
+            123782,
+            123792
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d664e20fa92cc291003e8/123805/126014/high-draw-clubhouse-stretch-quarter-zip-mark-monogram.jpg?camera_label=front",
+          "variant_ids": [
+            123805,
+            123802,
+            123803,
+            123804,
+            123806,
+            123807,
+            123808,
+            123809
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d664e20fa92cc291003e8/123756/126014/high-draw-clubhouse-stretch-quarter-zip-mark-monogram.jpg?camera_label=front",
+          "variant_ids": [
+            123756,
+            123726,
+            123736,
+            123746,
+            123766,
+            123776,
+            123786,
+            123796
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        }
+      ]
+    },
+    {
+      "id": "6b1d6650cd02fff7780f77a9",
+      "title": "High Draw Clubhouse Stretch Quarter-Zip — Mark-Only",
+      "blueprint_id": 2023,
+      "print_provider_id": 217,
+      "variants": [
+        {
+          "id": 123722,
+          "title": "2XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123726,
+          "title": "2XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123732,
+          "title": "3XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123736,
+          "title": "3XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123742,
+          "title": "4XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123746,
+          "title": "4XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123752,
+          "title": "L / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123756,
+          "title": "L / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123762,
+          "title": "M / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123766,
+          "title": "M / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123772,
+          "title": "S / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123776,
+          "title": "S / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123782,
+          "title": "XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123786,
+          "title": "XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123792,
+          "title": "XS / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123796,
+          "title": "XS / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123802,
+          "title": "2XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123803,
+          "title": "3XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123804,
+          "title": "4XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123805,
+          "title": "L / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123806,
+          "title": "M / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123807,
+          "title": "S / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123808,
+          "title": "XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123809,
+          "title": "XS / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6650cd02fff7780f77a9/123752/126014/high-draw-clubhouse-stretch-quarter-zip-mark-only.jpg?camera_label=front",
+          "variant_ids": [
+            123752,
+            123722,
+            123732,
+            123742,
+            123762,
+            123772,
+            123782,
+            123792
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6650cd02fff7780f77a9/123805/126014/high-draw-clubhouse-stretch-quarter-zip-mark-only.jpg?camera_label=front",
+          "variant_ids": [
+            123805,
+            123802,
+            123803,
+            123804,
+            123806,
+            123807,
+            123808,
+            123809
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6650cd02fff7780f77a9/123756/126014/high-draw-clubhouse-stretch-quarter-zip-mark-only.jpg?camera_label=front",
+          "variant_ids": [
+            123756,
+            123726,
+            123736,
+            123746,
+            123766,
+            123776,
+            123786,
+            123796
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        }
+      ]
+    },
+    {
+      "id": "6b1d6651bbc56b8f890434e7",
+      "title": "High Draw Clubhouse Stretch Quarter-Zip — Mark + Wordmark",
+      "blueprint_id": 2023,
+      "print_provider_id": 217,
+      "variants": [
+        {
+          "id": 123722,
+          "title": "2XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123726,
+          "title": "2XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123732,
+          "title": "3XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123736,
+          "title": "3XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123742,
+          "title": "4XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123746,
+          "title": "4XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123752,
+          "title": "L / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123756,
+          "title": "L / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123762,
+          "title": "M / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123766,
+          "title": "M / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123772,
+          "title": "S / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123776,
+          "title": "S / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123782,
+          "title": "XL / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123786,
+          "title": "XL / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123792,
+          "title": "XS / Black",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123796,
+          "title": "XS / True Navy",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123802,
+          "title": "2XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123803,
+          "title": "3XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123804,
+          "title": "4XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123805,
+          "title": "L / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123806,
+          "title": "M / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123807,
+          "title": "S / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123808,
+          "title": "XL / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        },
+        {
+          "id": 123809,
+          "title": "XS / Charcoal Grey",
+          "price": 6800,
+          "is_enabled": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6651bbc56b8f890434e7/123752/126014/high-draw-clubhouse-stretch-quarter-zip-mark-wordmark.jpg?camera_label=front",
+          "variant_ids": [
+            123752,
+            123722,
+            123732,
+            123742,
+            123762,
+            123772,
+            123782,
+            123792
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6651bbc56b8f890434e7/123805/126014/high-draw-clubhouse-stretch-quarter-zip-mark-wordmark.jpg?camera_label=front",
+          "variant_ids": [
+            123805,
+            123802,
+            123803,
+            123804,
+            123806,
+            123807,
+            123808,
+            123809
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        },
+        {
+          "src": "https://images-api.printify.com/mockup/6b1d6651bbc56b8f890434e7/123756/126014/high-draw-clubhouse-stretch-quarter-zip-mark-wordmark.jpg?camera_label=front",
+          "variant_ids": [
+            123756,
+            123726,
+            123736,
+            123746,
+            123766,
+            123776,
+            123786,
+            123796
+          ],
+          "position": "front_left_chest",
+          "is_default": true
+        }
+      ]
     }
-  ]
+  ],
+  "synced_at": "2026-12-12T15:21:22.187Z"
 }
